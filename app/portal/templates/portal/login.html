@@ -1,0 +1,1 @@
+{% extends 'portal/base.html' %}{% block content %}<div class="panel login"><p>Войдите под своей учётной записью автосервиса.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button>Войти</button></form></div>{% endblock %}
