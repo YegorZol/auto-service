@@ -1,0 +1,39 @@
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+.pgpass
+pgpass.conf
+*.pem
+*.key
+
+# Резервные копии и глобальные роли PostgreSQL
+*.dump
+*.backup
+*.bak
+/backup/*.tar
+/backup/*globals*.sql
+/backup/*roles*.sql
+
+# Python и будущее Django-приложение
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.sqlite3
+/staticfiles/
+/media/
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+~$*
+
+# Файл курсовой
+/*.docx
